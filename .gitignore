@@ -59,3 +59,5 @@ agent-ctx/
 .creds
 upload/pack-extract/
 agent/
+.taste-skill/
+.taste-skgate/
